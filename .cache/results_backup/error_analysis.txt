@@ -1,0 +1,30 @@
+GestureVoice error analysis — test split, overall accuracy 92.50%
+========================================================================
+
+Weakest letters (true -> accuracy):
+  S: 25.00% (150 of 200 misclassified)
+  V: 74.50% (51 of 200 misclassified)
+  X: 75.00% (50 of 200 misclassified)
+  I: 75.00% (50 of 200 misclassified)
+  Q: 75.00% (50 of 200 misclassified)
+  W: 81.00% (38 of 200 misclassified)
+
+Most frequent confusions (count, true letter -> predicted letter):
+    50  X -> B
+    50  V -> U
+    50  S -> Y
+    50  S -> T
+    50  Q -> Y
+    50  I -> V
+    48  S -> N
+    31  W -> O
+     6  W -> N
+     1  W -> Z
+     1  V -> G
+     1  S -> U
+     1  S -> G
+     1  P -> O
+
+Mean confidence on correct predictions: 0.9416
+Mean confidence on wrong predictions:   0.5720
+A confidence threshold above the wrong-prediction mean is a sensible cut-off for the live app.

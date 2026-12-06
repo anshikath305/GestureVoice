@@ -1,0 +1,60 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+service-account*.json
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Dataset and collected personal samples
+dataset/
+*.csv
+*.npz
+
+# Model training outputs and checkpoints
+*.h5
+*.weights.h5
+checkpoints/
+runs/
+logs/
+
+# Keep final trained models and required inference assets
+!models/
+models/*.keras
+models/*.json
+models/*.task
+
+# Keep example environment configuration
+.env.example
+.cache/

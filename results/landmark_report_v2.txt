@@ -1,0 +1,74 @@
+
+[eval] validation (dataset split v2): accuracy 92.79% on 555 samples
+              precision    recall  f1-score   support
+
+           C      0.943     0.856     0.897        97
+           L      0.971     0.990     0.980       100
+           O      0.730     0.944     0.824        89
+           T      1.000     1.000     1.000       100
+           U      1.000     0.989     0.994        91
+           V      0.983     0.756     0.855        78
+
+    accuracy                          0.928       555
+   macro avg      0.938     0.922     0.925       555
+weighted avg      0.939     0.928     0.929       555
+
+[eval] confusion matrix (rows = true, cols = predicted)
+            C     L     O     T     U     V
+     C     83     2    12     0     0     0
+     L      0    99     1     0     0     0
+     O      5     0    84     0     0     0
+     T      0     0     0   100     0     0
+     U      0     0     0     0    90     1
+     V      0     1    18     0     0    59
+[eval] per-class accuracy: C=85.6% L=99.0% O=94.4% T=100.0% U=98.9% V=75.6%
+
+[eval] test (dataset split v2, never trained on): accuracy 94.61% on 1131 samples
+              precision    recall  f1-score   support
+
+           C      0.926     0.969     0.947       195
+           L      0.976     1.000     0.988       200
+           O      0.809     0.917     0.859       180
+           T      1.000     1.000     1.000       200
+           U      1.000     0.979     0.989       192
+           V      0.985     0.780     0.871       164
+
+    accuracy                          0.946      1131
+   macro avg      0.949     0.941     0.942      1131
+weighted avg      0.950     0.946     0.946      1131
+
+[eval] confusion matrix (rows = true, cols = predicted)
+            C     L     O     T     U     V
+     C    189     4     2     0     0     0
+     L      0   200     0     0     0     0
+     O     15     0   165     0     0     0
+     T      0     0     0   200     0     0
+     U      0     0     2     0   188     2
+     V      0     1    35     0     0   128
+[eval] per-class accuracy: C=96.9% L=100.0% O=91.7% T=100.0% U=97.9% V=78.0%
+
+[eval] held-out live session (unseen): accuracy 96.88% on 192 samples
+              precision    recall  f1-score   support
+
+           C      1.000     0.906     0.951        32
+           L      0.914     1.000     0.955        32
+           O      0.938     0.938     0.938        32
+           T      1.000     1.000     1.000        32
+           U      0.969     0.969     0.969        32
+           V      1.000     1.000     1.000        32
+
+    accuracy                          0.969       192
+   macro avg      0.970     0.969     0.969       192
+weighted avg      0.970     0.969     0.969       192
+
+[eval] confusion matrix (rows = true, cols = predicted)
+            C     L     O     T     U     V
+     C     29     2     1     0     0     0
+     L      0    32     0     0     0     0
+     O      0     1    30     0     1     0
+     T      0     0     0    32     0     0
+     U      0     0     1     0    31     0
+     V      0     0     0     0     0    32
+[eval] per-class accuracy: C=90.6% L=100.0% O=93.8% T=100.0% U=96.9% V=100.0%
+
+summary v2: val=92.79%  test=94.61%  held-out-live=96.88%

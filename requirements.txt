@@ -1,0 +1,13 @@
+# GestureVoice runtime dependencies
+# Install with:  python -m pip install -r requirements.txt
+# Developed and verified with Python 3.12.14 on macOS (Apple Silicon, arm64).
+
+tensorflow==2.20.0        # Keras 3 based; CPU training on Apple Silicon works out of the box
+numpy<2.2                 # tensorflow 2.20 build constraint
+opencv-python>=4.9        # webcam capture, resizing, on-screen UI
+scikit-learn>=1.3         # evaluation metrics and classification report
+matplotlib>=3.7           # training curves and confusion matrix plots
+pyttsx3>=2.90             # cross-platform TTS fallback (macOS uses the `say` command)
+mediapipe==1.3.0          # hand landmarks that frame the CNN crop (Tasks API, no protobuf pin)
+# The hand-landmarker model is an asset, not a package:
+#   curl -fsSL -o models/hand_landmarker.task https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
